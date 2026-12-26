@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seogeospecialistexpert.github.io/sitemap.xml
